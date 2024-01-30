@@ -11,6 +11,7 @@ MetNet-3 by Google:
 - [Paper](https://arxiv.org/abs/2306.06079)
 
 ## Videos
+- [Graph neural networks: Variations and applications](https://youtu.be/cWIeTMklzNg?si=kKnkvwE0Z04MSk36)
 - [An Introduction to Graph Neural Networks: Models and Applications](https://youtu.be/zCEYiCxrL_0?si=ZrZV31WlBGlpIumG)
 - [Webinar - Peter Battaglia, Google DeepMind](https://youtu.be/Eul-JN9Nwb0?si=m6gmNYnUFcgHTdjO)
 - [GraphCast: Learning skillful medium-range global weather forecasting](https://youtu.be/PD1v5PCJs_o?si=QRgOQf7sN8fhRSmZ)
