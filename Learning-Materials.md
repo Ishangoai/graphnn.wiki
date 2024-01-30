@@ -2,6 +2,7 @@
 Graphcast by Google: short-term (10-days) weather forecasting
 - [Blog](https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/)
 - [Paper](https://arxiv.org/abs/2212.12794)
+- [Code](https://github.com/google-deepmind/graphcast)
 
 NeuralGCM by Google: long-term climate forecasts 
 - [Paper](https://arxiv.org/abs/2311.07222)
